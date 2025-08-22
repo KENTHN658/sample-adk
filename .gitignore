@@ -1,5 +1,6 @@
 #KEN
-.json
+service-account.json
+*.whl
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
